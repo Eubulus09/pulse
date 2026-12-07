@@ -1,0 +1,107 @@
+﻿:root {
+  --bg: #f4f6fb;
+  --bg-glow: #e8edfa;
+  --surface: #ffffff;
+  --surface-2: #f7f8fc;
+  --surface-3: #eef0f7;
+  --border: #e4e7f0;
+  --border-strong: #d3d8e6;
+  --text: #1b2230;
+  --muted: #67718a;
+  --heading: #0f1626;
+  --accent: #5b5bf5;
+  --accent-hover: #4a4ae0;
+  --accent-soft: rgba(91, 91, 245, 0.1);
+  --like: #e0245e;
+  --repost: #12a06b;
+  --save: #d99a00;
+  --danger: #d64545;
+  --danger-soft: rgba(214, 69, 69, 0.1);
+  --shadow: 0 1px 2px rgba(15, 22, 38, 0.04), 0 10px 30px rgba(15, 22, 38, 0.05);
+  --topbar-bg: rgba(255, 255, 255, 0.82);
+  --radius: 16px;
+  --radius-sm: 10px;
+  --sans: "Aptos", "Segoe UI", "Trebuchet MS", sans-serif;
+
+  color-scheme: light;
+  font: 15px/1.5 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='dark'] {
+  --bg: #0c0f18;
+  --bg-glow: #131a2b;
+  --surface: #121624;
+  --surface-2: #171c2c;
+  --surface-3: #1e2436;
+  --border: #232a3d;
+  --border-strong: #303a52;
+  --text: #dfe4f0;
+  --muted: #8b95ad;
+  --heading: #f3f5fb;
+  --accent: #7c7cff;
+  --accent-hover: #9090ff;
+  --accent-soft: rgba(124, 124, 255, 0.16);
+  --like: #ff5c8a;
+  --repost: #34d399;
+  --save: #fbbf24;
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 34px rgba(0, 0, 0, 0.35);
+  --topbar-bg: rgba(12, 15, 24, 0.82);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100svh;
+  background:
+    radial-gradient(900px 500px at 15% -5%, var(--bg-glow) 0%, transparent 65%),
+    var(--bg);
+  color: var(--text);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
